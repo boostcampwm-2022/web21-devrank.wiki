@@ -33,11 +33,11 @@
 
 ## 멘토링
 
-- [Week1](https://github.com/boostcampwm-2022/web21-devrank/wiki/1주차-멘토링)
-- [Week2](https://github.com/boostcampwm-2022/web21-devrank/wiki/2주차-멘토링)
-- [Week3](https://github.com/boostcampwm-2022/web21-devrank/wiki/3주차-멘토링)
-- [Week4](https://github.com/boostcampwm-2022/web21-devrank/wiki/4주차-멘토링)
-- [Week5](https://github.com/boostcampwm-2022/web21-devrank/wiki/5주차-멘토링)
+👨‍🏫 [Week1](https://github.com/boostcampwm-2022/web21-devrank/wiki/1주차-멘토링)  
+👨‍🏫 [Week2](https://github.com/boostcampwm-2022/web21-devrank/wiki/2주차-멘토링)  
+👨‍🏫 [Week3](https://github.com/boostcampwm-2022/web21-devrank/wiki/3주차-멘토링)  
+👨‍🏫 [Week4](https://github.com/boostcampwm-2022/web21-devrank/wiki/4주차-멘토링)  
+👨‍🏫 [Week5](https://github.com/boostcampwm-2022/web21-devrank/wiki/5주차-멘토링)
 
 ## 회고
 
