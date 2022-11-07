@@ -24,9 +24,9 @@
 
 ## 회고
 
-- [Week1]()
-- [Week2]()
-- [Week3]()
-- [Week4]()
-- [Week5]()
-- [Week6]()
+- [Week1](https://github.com/boostcampwm-2022/web21-devrank/wiki/1주차-회고록)
+- [Week2](https://github.com/boostcampwm-2022/web21-devrank/wiki/2주차-회고록)
+- [Week3](https://github.com/boostcampwm-2022/web21-devrank/wiki/3주차-회고록)
+- [Week4](https://github.com/boostcampwm-2022/web21-devrank/wiki/4주차-회고록)
+- [Week5](https://github.com/boostcampwm-2022/web21-devrank/wiki/5주차-회고록)
+- [Week6](https://github.com/boostcampwm-2022/web21-devrank/wiki/6주차-회고록)
