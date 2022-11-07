@@ -20,6 +20,12 @@
 
 ## 스프린트 계획 회의
 
+- [Week2](https://github.com/boostcampwm-2022/web21-devrank/wiki/2주차-스프린트-계획)
+- [Week3](https://github.com/boostcampwm-2022/web21-devrank/wiki/3주차-스프린트-계획)
+- [Week4](https://github.com/boostcampwm-2022/web21-devrank/wiki/4주차-스프린트-계획)
+- [Week5](https://github.com/boostcampwm-2022/web21-devrank/wiki/5주차-스프린트-계획)
+- [Week6](https://github.com/boostcampwm-2022/web21-devrank/wiki/6주차-스프린트-계획)
+
 ## 멘토링
 
 ## 회고
