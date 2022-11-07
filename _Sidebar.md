@@ -18,6 +18,8 @@
 
 ## 데일리 스크럼
 
+- 📔 [데일리 스크럼]()
+
 ## 스프린트 계획 회의
 
 - [Week2](https://github.com/boostcampwm-2022/web21-devrank/wiki/2주차-스프린트-계획)
