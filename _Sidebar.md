@@ -5,7 +5,9 @@
 
 ## 팀 문화
 🤙 [그라운드 룰](https://github.com/boostcampwm-2022/web21-devrank/wiki/Ground-rule)
+
 ⌨️ [컨벤션](https://github.com/boostcampwm-2022/web21-devrank/wiki/Convention)
+
 🌳 [브랜치 전략](https://github.com/boostcampwm-2022/web21-devrank/wiki/Git-branch-전략)
 
 ## 개발
