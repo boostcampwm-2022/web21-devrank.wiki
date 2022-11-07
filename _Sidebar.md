@@ -1,4 +1,4 @@
-# Devrank 
+# 🚀 Devrank 
 
 ## 팀 소개
 
@@ -32,6 +32,9 @@
 🏃 [Week6](https://github.com/boostcampwm-2022/web21-devrank/wiki/6주차-스프린트-계획)
 
 ## 멘토링
+
+- [Week1](https://github.com/boostcampwm-2022/web21-devrank/wiki/1주차-멘토링)
+- [Week1](https://github.com/boostcampwm-2022/web21-devrank/wiki/1주차-멘토링)
 
 ## 회고
 
