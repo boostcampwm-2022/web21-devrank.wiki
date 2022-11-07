@@ -1,10 +1,10 @@
-# Convention
+# 🔒 Convention
 
-## Code Convention
+## 💻 Code Convention
 
 안지키다 적발 시 `-1000`원 👍 
 
-### Naming
+### 🏷️ Naming
 
 - 컴포넌트 파일은 `PascalCase`로 작성한다. Ex) `Component.tsx`
 - jsx가 포함된 컴포넌트 파일은 확장자를 `.tsx`로 이외는 `.ts`로 작성한다. 
@@ -18,7 +18,7 @@
 - 매직 넘버 금지(상수 사용)
 - 비동기는 `async-await`로 통일한다.
 
-## Commit Convention
+## 📨 Commit Convention
 
 - 제목은 최대 50 글자까지만 입력
 - 제목 아래 본문 사이에 공백은 필수로 포함
