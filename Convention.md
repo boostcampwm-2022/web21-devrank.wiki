@@ -11,25 +11,6 @@
 - 백엔드 파일명은 `kebab-case`로 작성하고 목적을 "."으로 구분하여 작성한다. Ex) `user-article.contorller.js`
 - 폴더명은 `kebab-case`로 작성한다.
 
-### Branch name
-
-```
-main # 실제 배포되는 branch
-ㄴ develop # 현재 개발되고 있는 branch
-	ㄴ feature # 새로운 기능 개발을 위한 branch
-	ㄴ refactor # 리팩토링을 위한 branch
-	ㄴ fix # 버그 수정을 위한 branch
-	ㄴ chore # 코드 변경이 없는 수정 branch
-        ㄴ docs # .md 같은 문서 작업 branch
-        ㄴ style # 스타일(디자인) 관련 작업 branch
-        ㄴ ci # ci/cd 관련 작업(github action 수정) branch
-ㄴ hotfix # 배포 중 급한 오류수정을 위한 branch, main에서 분기
-```
-
-- `[Commit label]/[목적]` 형식으로 사용해 라벨과 목적을 "/"로 분리
-- 브랜치 이름은 `kebab-case`로 작성해 띄워쓰기는 "-"로 구분
-- Ex) `feature/login`, `feature/user-register`
-
 ## Commit Convention
 
 - 제목은 최대 50 글자까지만 입력
