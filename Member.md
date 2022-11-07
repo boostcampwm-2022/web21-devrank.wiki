@@ -7,7 +7,7 @@
 J004_강시온 | J172_장우석 | J183_정성윤 | J86_정윤규
 -- | -- | -- | --
   |   |   |  
-zaehuun | jiho-bae | Dev-Beom | hanbyeol
+zaehuun | jang-wooseok | Dev-Beom | hanbyeol
 
 <!--EndFragment-->
 </body>
