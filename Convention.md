@@ -18,6 +18,23 @@
 - 매직 넘버 금지(상수 사용)
 - 비동기는 `async-await`로 통일한다.
 
+### 💅 Prettier
+
+Prettier 설정
+
+```
+{
+  "tabWidth": 2,
+  "semi": true,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "printWidth": 120,
+  "arrowParens": "always",
+  "endOfLine": "auto",
+  "bracketSameLine": false
+}
+```
+
 ## 📨 Commit Convention
 
 - 제목은 최대 50 글자까지만 입력
