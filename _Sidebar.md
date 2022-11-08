@@ -12,11 +12,11 @@
 
 ## 개발 문서
 
-🎨 피그마 기획서  
-📜 Backlog  
-📚 회의록  
-📒 API  
-📖 ERD  
+🎨 [피그마]()
+📚 [기획서](https://github.com/boostcampwm-2022/web21-devrank/wiki/기획서)  
+📜 [Backlog]()    
+📒 [API 명세]()  
+📖 [ERD]()  
 📝 [Dev log](https://github.com/boostcampwm-2022/web21-devrank/wiki/Dev-Log)
 
 ## 데일리 스크럼
