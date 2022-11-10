@@ -12,7 +12,7 @@
 
 ## 개발 문서
 
-🎨 [피그마]()  
+🎨 [피그마](https://www.figma.com/file/npTOyaObPr26zeBF4rix8N/boostcamp-team-library?node-id=414%3A1769)  
 📚 [기획서](https://github.com/boostcampwm-2022/web21-devrank/wiki/기획서)   
 📜 [Backlog]()    
 📒 [API 명세]()  
