@@ -20,7 +20,9 @@
 
 ### 💅 Prettier
 
-Prettier 설정
+#### 프론트엔드 Prettier 설정
+
+importOrder를 통해 import문 순서 조정
 
 ```
 {
@@ -31,8 +33,25 @@ Prettier 설정
   "printWidth": 120,
   "arrowParens": "always",
   "endOfLine": "auto",
-  "bracketSameLine": false
+  "bracketSameLine": false,
+  "importOrderParserPlugins": ["typescript"],
+  "importOrder": [
+    "^@",
+    "^~",
+    "^[a-z]",
+    "^\\.\\.(?!/?$)",
+    "^\\.\\./?$",
+    "^\\./(?=.*/)(?!/?$)",
+    "^\\.(?!/?$)",
+    "^\\./?$"
+  ],
+  "importOrderSortSpecifiers": true
 }
+```
+
+#### 백엔드 prettier 설정
+
+```
 ```
 
 ## 📨 Commit Convention
