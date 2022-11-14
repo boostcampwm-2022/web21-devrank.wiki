@@ -20,7 +20,7 @@
 🛠️ [기술스택](https://github.com/boostcampwm-2022/web21-devrank/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
 📒 [API 명세]()  
 📖 [ERD]()  
-📝 [Dev log](https://github.com/boostcampwm-2022/web21-devrank/wiki/Dev-Log)
+📝 [Dev log](https://empty-hardhat-ffb.notion.site/Dev-Log-72b87061b22949309edcd0ff56739ff4)
 
 ## 데일리 스크럼
 
