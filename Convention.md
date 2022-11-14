@@ -36,17 +36,20 @@ importOrder를 통해 import문 순서 조정
   "bracketSameLine": false,
   "importOrderParserPlugins": ["typescript"],
   "importOrder": [
-    "^@",
-    "^~",
-    "^[a-z]",
-    "^\\.\\.(?!/?$)",
-    "^\\.\\./?$",
-    "^\\./(?=.*/)(?!/?$)",
-    "^\\.(?!/?$)",
-    "^\\./?$"
+    "^next",
+    "<THIRD_PARTY_MODULES>",
+    "^@components/(.*)$",
+    "^@contexts/(.*)$",
+    "^@hooks/(.*)$",
+    "^@apis/(.*)$",
+    "^@types/(.*)$",
+    "^@styles/(.*)$",
+    "^@utils/(.*)$",
+    "^~"
   ],
   "importOrderSortSpecifiers": true
 }
+
 ```
 
 #### 백엔드 prettier 설정
