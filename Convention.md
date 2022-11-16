@@ -19,6 +19,11 @@
 - 매직 넘버 금지(상수 사용)
 - 비동기는 `async-await`로 통일한다.
 
+### 🔒Typescript
+
+- 대부분은 type alias말고 interface로 작성한다.
+- interface naming은 `PascalCase`로 작성한다. Ex) `interface HeaderProps{}`
+
 ### React
 
 - 컴포넌트 함수형으로 작성한다.
