@@ -12,6 +12,7 @@
 - 상수는 `UPPER_SNAKE_CASE`로 작성한다.
 - 백엔드 파일명은 `kebab-case`로 작성하고 목적을 "."으로 구분하여 작성한다. Ex) `user-article.contorller.js`
 - 폴더명은 `kebab-case`로 작성한다.
+- 컴포넌트 폴더명은 `PascalCase`로 작성한다.
 - boolean형 함수 or 변수명은 `is`로 시작한다.
 - 배열 변수명은 `List`를 뒤에 붙인다. Ex) `chatList`
 - 변수는 선언 시 초기화한다.
