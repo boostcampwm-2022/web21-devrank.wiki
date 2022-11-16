@@ -51,9 +51,10 @@ export default Component;
       "arrowParens": "always",
       "endOfLine": "auto",
       "bracketSameLine": false,
-      "importOrderParserPlugins": ["typescript"],
+      "importOrderParserPlugins": ["typescript", "jsx"],
       "importOrder": [
         "^next",
+        "^[a-z_\\-]+",
         "<THIRD_PARTY_MODULES>",
         "^@components/(.*)$",
         "^@contexts/(.*)$",
@@ -69,30 +70,31 @@ export default Component;
     ```
     
 - backend prettier
- ```
-{
-  "tabWidth": 2,
-  "semi": true,
-  "singleQuote": true,
-  "trailingComma": "all",
-  "printWidth": 120,
-  "arrowParens": "always",
-  "endOfLine": "auto",
-  "bracketSameLine": false,
-  "importOrderParserPlugins": ["typescript", "decorators-legacy"],
-  "importOrder": [
-    "^@",
-    "^~",
-    "^[a-z]",
-    "^\\.\\.(?!/?$)",
-    "^\\.\\./?$",
-    "^\\./(?=.*/)(?!/?$)",
-    "^\\.(?!/?$)",
-    "^\\./?$"
-  ],
-  "importOrderSortSpecifiers": true
-}
-```
+    
+    ```
+    {
+     "tabWidth": 2,
+     "semi": true,
+     "singleQuote": true,
+     "trailingComma": "all",
+     "printWidth": 120,
+     "arrowParens": "always",
+     "endOfLine": "auto",
+     "bracketSameLine": false,
+     "importOrderParserPlugins": ["typescript", "decorators-legacy"],
+     "importOrder": [
+       "^@",
+       "^~",
+       "^[a-z]",
+       "^\\.\\.(?!/?$)",
+       "^\\.\\./?$",
+       "^\\./(?=.*/)(?!/?$)",
+       "^\\.(?!/?$)",
+       "^\\./?$"
+     ],
+     "importOrderSortSpecifiers": true
+    }
+    ```
 
 
 ### ✨Eslint
