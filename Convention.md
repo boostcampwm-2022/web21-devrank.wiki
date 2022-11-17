@@ -39,160 +39,160 @@ export default Component;
 
 ### 💅 Prettier
 
-- frontend prettier
-    
-    ```
-    {
-      "tabWidth": 2,
-      "semi": true,
-      "singleQuote": true,
-      "trailingComma": "all",
-      "printWidth": 120,
-      "arrowParens": "always",
-      "endOfLine": "auto",
-      "bracketSameLine": false,
-      "importOrderParserPlugins": ["typescript", "jsx"],
-      "importOrder": [
-        "^next",
-        "^[a-z_\\-]+",
-        "<THIRD_PARTY_MODULES>",
-        "^@components/(.*)$",
-        "^@contexts/(.*)$",
-        "^@hooks/(.*)$",
-        "^@apis/(.*)$",
-        "^@types/(.*)$",
-        "^@styles/(.*)$",
-        "^@utils/(.*)$",
-        "^~"
-      ],
-      "importOrderSortSpecifiers": true
-    }
-    ```
+- 프론트엔드
+```
+{
+  "tabWidth": 2,
+  "semi": true,
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "trailingComma": "all",
+  "printWidth": 120,
+  "arrowParens": "always",
+  "endOfLine": "auto",
+  "bracketSameLine": false,
+  "importOrderParserPlugins": ["typescript", "jsx"],
+  "importOrder": [
+    "^next",
+    "^[a-z_\\-]+",
+    "<THIRD_PARTY_MODULES>",
+    "^@components/(.*)$",
+    "^@contexts/(.*)$",
+    "^@hooks/(.*)$",
+    "^@apis/(.*)$",
+    "^@types/(.*)$",
+    "^@styles/(.*)$",
+    "^@utils/(.*)$",
+    "^~"
+  ],
+  "importOrderSortSpecifiers": true
+}
+```
     
 - backend prettier
-    
-    ```
-    {
-     "tabWidth": 2,
-     "semi": true,
-     "singleQuote": true,
-     "trailingComma": "all",
-     "printWidth": 120,
-     "arrowParens": "always",
-     "endOfLine": "auto",
-     "bracketSameLine": false,
-     "importOrderParserPlugins": ["typescript", "decorators-legacy"],
-     "importOrder": [
-       "^@",
-       "^~",
-       "^[a-z]",
-       "^\\.\\.(?!/?$)",
-       "^\\.\\./?$",
-       "^\\./(?=.*/)(?!/?$)",
-       "^\\.(?!/?$)",
-       "^\\./?$"
-     ],
-     "importOrderSortSpecifiers": true
-    }
-    ```
 
+{
+ "tabWidth": 2,
+ "semi": true,
+ "singleQuote": true,
+ "trailingComma": "all",
+ "printWidth": 120,
+ "arrowParens": "always",
+ "endOfLine": "auto",
+ "bracketSameLine": false,
+ "importOrderParserPlugins": ["typescript", "decorators-legacy"],
+ "importOrder": [
+   "^@",
+   "^~",
+   "^[a-z]",
+   "^\\.\\.(?!/?$)",
+   "^\\.\\./?$",
+   "^\\./(?=.*/)(?!/?$)",
+   "^\\.(?!/?$)",
+   "^\\./?$"
+ ],
+ "importOrderSortSpecifiers": true
+}
 
 ### ✨Eslint
 
 - Frontend lint
-    
-    ```json
-    {
-      "root": true,
-      "env": {
-        "browser": true,
-        "node": true,
-        "es2021": true
+```
+module.exports = {
+  env: {
+    browser: true,
+    node: true,
+    es2021: true,
+  },
+  parser: '@typescript-eslint/parser',
+  extends: [
+    'eslint:recommended',
+    'plugin:react/recommended',
+    'plugin:import/recommended',
+    'plugin:import/typescript',
+    'plugin:prettier/recommended',
+    'plugin:@typescript-eslint/recommended',
+    'plugin:storybook/recommended',
+    'eslint-config-prettier',
+  ],
+  parserOptions: {
+    ecmaVersion: 'latest',
+    sourceType: 'module',
+    project: 'tsconfig.eslint.json',
+    tsconfigRootDir: __dirname,
+    ecmaFeatures: {
+      jsx: true,
+    },
+  },
+  plugins: ['react', '@typescript-eslint', 'react-hooks', 'import', 'prettier'],
+  rules: {
+    'no-unused-vars': 'off',
+    'no-console': 'off',
+    'import/prefer-default-export': 'off',
+    'react/prop-types': 'off',
+    'react/jsx-filename-extension': ['warn', { extensions: ['js', 'jsx', '.ts', '.tsx'] }],
+    'react/jsx-props-no-spreading': ['warn', { custom: 'ignore' }],
+    'react/react-in-jsx-scope': 'off',
+    'react/jsx-uses-react': 'off',
+    'react-hooks/exhaustive-deps': 'warn',
+    '@typescript-eslint/no-unused-vars': 'error',
+    '@typescript-eslint/no-empty-interface': 'off',
+    '@typescript-eslint/no-explicit-any': 'off',
+    '@typescript-eslint/no-var-requires': 'off',
+    'import/no-unresolved': 'off',
+  },
+  settings: {
+    react: {
+      version: 'detect',
+    },
+    'import/resolver': {
+      node: {
+        extensions: ['.js', '.jsx', '.ts', '.tsx'],
       },
-      "parser": "@typescript-eslint/parser",
-      "extends": [
-        "eslint:recommended",
-        "plugin:react/recommended",
-        "plugin:import/recommended",
-        "plugin:prettier/recommended",
-        "plugin:@typescript-eslint/recommended",
-        "eslint-config-prettier"
-      ],
-      "parserOptions": {
-        "ecmaVersion": "latest",
-        "sourceType": "module",
-        "project": "./tsconfig.json",
-        "ecmaFeatures": {
-          "jsx": true
-        }
+    },
+    'prettier/prettier': [
+      'error',
+      {
+        endOfLine: 'auto',
       },
-      "plugins": ["react", "@typescript-eslint", "import", "prettier"],
-      "rules": {
-        "no-unused-vars": "warn",
-        "no-console": "off",
-        "import/prefer-default-export": "off",
-        "react/prop-types": "off",
-        "react/jsx-filename-extension": ["warn", { "extensions": ["js", "jsx", ".ts", ".tsx"] }],
-        "react-hooks/exhaustive-deps": "warn",
-        "react/jsx-props-no-spreading": ["warn", { "custom": "ignore" }],
-        "react/react-in-jsx-scope": "off",
-        "react/jsx-uses-react": "off",
-        "@typescript-eslint/no-empty-interface": "off",
-        "@typescript-eslint/no-explicit-any": "off",
-        "@typescript-eslint/no-var-requires": "off",
-      },
-      "settings": {
-        "react": {
-          "version": "detect"
-        },
-        "import/resolver": {
-          "node": {
-            "extensions": [".js", ".jsx", ".ts", ".tsx"]
-          }
-        },
-        "prettier/prettier": [
-          "error",
-          {
-            "endOfLine": "auto"
-          }
-        ]
-      },
-      "ignorePatterns": ["build", "dist", "public", "node_modules/"]
-    }
-    ```
+    ],
+  },
+  ignorePatterns: ['build', 'dist', 'public', 'node_modules/'],
+};
+```
     
 - Backend lint
-    
-    ```jsx
-    module.exports = {
-      parser: '@typescript-eslint/parser',
-      parserOptions: {
-        project: 'tsconfig.json',
-        tsconfigRootDir: __dirname,
-        sourceType: 'module',
-      },
-      plugins: ['prettier', '@typescript-eslint/eslint-plugin'],
-      extends: ['prettier', 'plugin:@typescript-eslint/recommended', 'plugin:prettier/recommended'],
-      overrides: [
-        {
-          files: ['**/*.js', '**/*.ts', '**/*.tsx'],
-        },
-      ],
-      root: true,
-      env: {
-        node: true,
-        jest: true,
-      },
-      ignorePatterns: ['.eslintrc.js'],
-      rules: {
-        'prettier/prettier': 'error',
-        '@typescript-eslint/interface-name-prefix': 'off',
-        '@typescript-eslint/explicit-function-return-type': 'off',
-        '@typescript-eslint/explicit-module-boundary-types': 'off',
-        '@typescript-eslint/no-explicit-any': 'off',
-      },
-    };
-    ```
+
+```
+module.exports = {
+  parser: '@typescript-eslint/parser',
+  parserOptions: {
+    project: 'tsconfig.json',
+    tsconfigRootDir: __dirname,
+    sourceType: 'module',
+  },
+  plugins: ['prettier', '@typescript-eslint/eslint-plugin'],
+  extends: ['prettier', 'plugin:@typescript-eslint/recommended', 'plugin:prettier/recommended'],
+  overrides: [
+    {
+      files: ['**/*.js', '**/*.ts', '**/*.tsx'],
+    },
+  ],
+  root: true,
+  env: {
+    node: true,
+    jest: true,
+  },
+  ignorePatterns: ['.eslintrc.js'],
+  rules: {
+    'prettier/prettier': 'error',
+    '@typescript-eslint/interface-name-prefix': 'off',
+    '@typescript-eslint/explicit-function-return-type': 'off',
+    '@typescript-eslint/explicit-module-boundary-types': 'off',
+    '@typescript-eslint/no-explicit-any': 'off',
+  },
+};
+```
 
 ## 📨 Commit Convention
 
