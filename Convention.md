@@ -21,7 +21,7 @@
 
 ### 🔒Typescript
 
-- 대부분은 type alias말고 interface로 작성한다.
+- 꼭 필요한 상황이 아니면 type alias말고 interface로 작성한다.
 - interface naming은 `PascalCase`로 작성한다. Ex) `interface HeaderProps{}`
 
 ### React
