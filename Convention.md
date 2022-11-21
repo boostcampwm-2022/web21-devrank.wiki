@@ -71,6 +71,7 @@ export default Component;
     
 - backend prettier
 
+```
 {
  "tabWidth": 2,
  "semi": true,
@@ -93,6 +94,7 @@ export default Component;
  ],
  "importOrderSortSpecifiers": true
 }
+```
 
 ### ✨Eslint
 
