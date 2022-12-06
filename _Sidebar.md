@@ -16,7 +16,7 @@
 
 🎨 [피그마](https://www.figma.com/file/npTOyaObPr26zeBF4rix8N/boostcamp-team-library?node-id=414%3A1769)  
 📚 [기획서](https://github.com/boostcampwm-2022/web21-devrank/wiki/기획서)   
-📜 [Backlog]()    
+📜 [Backlog](https://github.com/orgs/boostcampwm-2022/projects/76)    
 🛠️ [기술스택](https://github.com/boostcampwm-2022/web21-devrank/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
 📒 [API 명세]()  
 📝 [Dev log](https://empty-hardhat-ffb.notion.site/Dev-Log-72b87061b22949309edcd0ff56739ff4)
