@@ -2,10 +2,6 @@
 
 🏠 [Home](https://github.com/boostcampwm-2022/web21-devrank/wiki)
 
-## 팀 소개
-
-👨‍👩‍👧‍👦 [팀원](https://github.com/boostcampwm-2022/web21-devrank/wiki/Member)
-
 ## 팀 문화
 
 🤝 [그라운드 룰](https://github.com/boostcampwm-2022/web21-devrank/wiki/Ground-rule)  
